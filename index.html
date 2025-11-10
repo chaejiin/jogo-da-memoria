@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jogo Da Memória</title>
+  <link rel="stylesheet" href="./src/styles/reset.css">
+  <link rel="stylesheet" href="./src/styles/main.css">
+</head>
+<body>
+  <!-- Menu Inicial -->
+  <div class="menu-screen" id="menuScreen">
+    <div class="menu-container">
+      <h1>🎮 JOGO DA MEMÓRIA</h1>
+      <p>Encontre todos os pares de emojis!</p>
+      <button class="start-button" onclick="startGame()">INICIAR JOGO</button>
+    </div>
+  </div>
+
+  <!-- Tela do Jogo -->
+  <div class="container" id="gameScreen" style="display: none;">
+    <h2>JOGO DA MEMÓRIA</h2>
+    <div class="info">
+      <span id="moves">Jogadas: 0</span>
+      <span id="timer">Tempo: 0s</span>
+    </div>
+    <div class="game" id="gameBoard"></div>
+    <button class="reset" onclick="resetGame()">REINICIAR</button>
+  </div>
+
+  <!-- Tela de Vitória -->
+  <div class="victory-screen" id="victoryScreen" style="display: none;">
+    <div class="victory-container">
+      <h1>🎉 PARABÉNS! 🎉</h1>
+      <p class="victory-message">Você completou o jogo!</p>
+      <div class="victory-stats">
+        <p>⏱️ Tempo: <span id="finalTime">0s</span></p>
+        <p>🎯 Jogadas: <span id="finalMoves">0</span></p>
+      </div>
+      <div class="victory-buttons">
+        <button class="play-again-button" onclick="playAgain()">JOGAR NOVAMENTE</button>
+        <button class="menu-button" onclick="backToMenu()">MENU INICIAL</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="./scripts/engine.js"></script>
+</body>
+</html>
